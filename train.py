@@ -803,7 +803,7 @@ WINDOW_PATTERN = "SSLL"# sliding window pattern: L=full, S=half context
 # Optimization
 TOTAL_BATCH_SIZE = 2 ** 16
 EMBEDDING_LR = 0.6
-UNEMBEDDING_LR = 0.006
+UNEMBEDDING_LR = 0.007
 MATRIX_LR = 0.04
 SCALAR_LR = 0.46
 WEIGHT_DECAY = 0.105
