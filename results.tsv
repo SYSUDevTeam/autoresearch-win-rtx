@@ -1,0 +1,147 @@
+commit	val_bpb	memory_gb	status	description
+a4123c6	0.770695	5.3	keep	baseline
+144e413	0.748790	5.3	keep	set warmdown ratio to 0.35
+61e93c0	0.740633	5.3	keep	set final lr frac to 0.08
+1893bb0	0.733112	5.3	keep	set weight decay to 0.1
+3ad7197	0.747170	5.3	discard	set matrix lr to 0.05
+be8b571	0.837792	5.3	discard	set scalar lr to 0.4
+f1b8715	0.721402	5.3	keep	set unembedding lr to 0.006
+51ebbe0	0.741762	5.3	discard	set embedding lr to 0.5
+56a1a68	0.741927	5.3	discard	set adam betas to (0.85, 0.97)
+387956b	0.718899	5.3	keep	set window pattern to "SSLL"
+9737d80	0.705282	5.7	keep	set aspect ratio to 72
+623fa0e	0.787518	5.5	discard	set head dim to 64
+fe33c8f	0.700985	5.2	keep	set depth to 7
+2299669	0.749909	5.2	discard	set warmup ratio to 0.02
+3b439c2	0.733027	5.2	discard	set warmdown ratio to 0.65
+46666be	0.695540	5.2	keep	set final lr frac to 0.15
+2d39320	0.692048	5.2	keep	set weight decay to 0.3
+7569a03	0.655596	5.2	keep	set matrix lr to 0.05
+734a3aa	0.696681	5.2	discard	set scalar lr to 0.4
+92b95d6	0.687763	5.2	discard	set unembedding lr to 0.003
+5e1035f	0.769400	5.2	discard	set embedding lr to 0.5
+3af42c4	0.663517	5.2	discard	set adam betas to (0.85, 0.97)
+1c6ff20	0.660695	5.2	discard	set window pattern to "LLLL"
+6bcefec	0.656245	5.2	discard	set aspect ratio to 56
+38da5df	0.657463	5.2	discard	set head dim to 64
+07c30d9	0.908793	6.4	discard	set depth to 9
+0cf1d2e	0.723326	5.2	discard	set warmup ratio to 0.02
+157d723	0.673753	5.2	discard	set warmdown ratio to 0.65
+cadf2fa	0.660689	5.2	discard	set final lr frac to 0.08
+1470a2c	0.663631	5.2	discard	set weight decay to 0.1
+52bcd3a	0.694534	5.2	discard	set matrix lr to 0.03
+07f8e11	0.691673	5.2	discard	set scalar lr to 0.4
+ba3dd1a	0.687326	5.2	discard	set unembedding lr to 0.003
+793eeaa	0.755514	5.2	discard	set embedding lr to 0.5
+eb6c255	0.662818	5.2	discard	set adam betas to (0.85, 0.97)
+34dd189	0.659223	5.2	discard	set window pattern to "LLLL"
+680f0d5	0.654540	5.2	keep	set aspect ratio to 56
+51f1ca7	0.597507	5.0	keep	set head dim to 64
+47fcb86	0.675309	5.4	discard	set depth to 9
+1eb1437	0.641164	5.0	discard	set warmup ratio to 0.02
+01039b5	0.607909	5.0	discard	set warmdown ratio to 0.65
+06f9017	0.600481	5.0	discard	set final lr frac to 0.08
+6251d79	0.602791	5.0	discard	set weight decay to 0.1
+5116a09	0.621978	5.0	discard	set matrix lr to 0.03
+1d16ef3	0.596622	5.0	keep	set scalar lr to 0.4
+c2f9632	0.624676	5.0	discard	set unembedding lr to 0.003
+18aab4a	0.597204	5.0	discard	set embedding lr to 0.5
+c3c54b7	0.599501	5.0	discard	set adam betas to (0.85, 0.97)
+6cac844	0.600471	5.0	discard	set window pattern to "LLLL"
+799d1f9	0.629710	5.1	discard	set depth to 8
+ab803c3	0.517773	5.0	keep	halve total batch size
+9cca6ab	0.486823	5.0	keep	halve total batch size again
+12df554	0.473552	5.0	keep	halve total batch size once more
+18f1543	0.476880	4.9	discard	halve total batch size to minimum
+5f53292	0.480488	5.0	discard	set total batch size to 3x2^15
+372f7c5	0.471929	5.0	keep	set weight decay to 0.2
+12eafa9	0.470621	5.0	keep	set weight decay to 0.1
+de22388	0.470682	5.0	discard	set weight decay to 0.05
+0dfc460	0.471523	5.0	discard	set weight decay to 0.0
+0624909	0.470058	5.0	keep	set matrix lr to 0.04
+f0dfaf4	0.470624	5.0	discard	set matrix lr to 0.03
+e5bf001	0.470002	5.0	keep	set weight decay to 0.08
+4f0c916	0.470308	5.0	discard	set weight decay to 0.07
+1eef3f9	0.469349	5.0	keep	set final lr frac to 0.1
+b4f1afe	0.468884	5.0	keep	set final lr frac to 0.05
+0c5e170	0.469915	5.0	discard	set final lr frac to 0.0
+bb0f6cd	0.467650	5.0	keep	set warmdown ratio to 0.5
+2829573	0.466955	5.0	keep	set warmdown ratio to 0.65
+ca41263	0.467384	5.0	discard	set warmdown ratio to 0.8
+e9bafd8	0.467315	5.0	discard	set final lr frac to 0.04
+7f3693b	0.467122	5.0	discard	set final lr frac to 0.03
+609c8fa	0.467057	5.0	discard	set warmdown ratio to 0.6
+d0bf718	0.467139	5.0	discard	set warmdown ratio to 0.7
+9f10f4b	0.466826	5.0	keep	set weight decay to 0.09
+bffd506	0.466848	5.0	discard	set warmdown ratio to 0.6
+73cd19e	0.466886	5.0	discard	set final lr frac to 0.03
+1e8e1b7	0.466812	5.0	keep	set weight decay to 0.095
+1849663	0.466450	5.0	keep	set weight decay to 0.1
+c8fa548	0.466274	5.0	keep	set weight decay to 0.105
+1c025fa	0.466444	5.0	discard	set weight decay to 0.11
+cc57d44	0.466529	5.0	discard	set matrix lr to 0.042
+94633bc	0.466773	5.0	discard	set matrix lr to 0.038
+03f3746	0.466904	5.0	discard	set weight decay to 0.1075
+e142498	0.466381	5.0	discard	set weight decay to 0.1025
+d5dc9c9	0.467210	5.0	discard	set weight decay to 0.10375
+6de726d	0.466497	5.0	discard	set weight decay to 0.10625
+4927713	0.466531	5.0	discard	set weight decay to 0.104
+3ab67e8	0.466349	5.0	discard	set weight decay to 0.106
+902fa88	0.466568	5.0	discard	set final lr frac to 0.045
+741ecba	0.466744	5.0	discard	set warmdown ratio to 0.625
+faa9a21	0.466513	5.0	discard	set final lr frac to 0.055
+bccfce3	0.466700	5.0	discard	set warmdown ratio to 0.675
+3b9ba3e	0.466456	5.0	discard	set unembedding lr to 0.007
+098a9e2	0.467819	5.0	discard	set unembedding lr to 0.005
+754d111	0.466924	5.0	discard	set embedding lr to 0.65
+2ca645e	0.466566	5.0	discard	set embedding lr to 0.55
+b2d5818	0.466770	5.0	discard	set scalar lr to 0.35
+ecd21f0	0.466284	5.0	discard	set scalar lr to 0.45
+5780500	0.466595	5.0	discard	set adam betas to (0.8, 0.96)
+893334a	0.466834	5.0	discard	set adam betas to (0.8, 0.94)
+fdf283b	0.466494	5.0	discard	set scalar lr to 0.425
+a1bc05b	0.466589	5.0	discard	set scalar lr to 0.43
+642d164	0.466565	5.0	discard	set scalar lr to 0.44
+7857e4b	0.466259	5.0	keep	set scalar lr to 0.46
+0d6b77b	0.466768	5.0	discard	set scalar lr to 0.47
+b824d07	0.466612	5.0	discard	set scalar lr to 0.48
+2c5c6fd	0.466439	5.0	discard	set scalar lr to 0.50
+947f903	0.467880	5.0	discard	set warmup ratio to 0.005
+8ac4b1c	0.469844	5.0	discard	set warmup ratio to 0.01
+cb20648	0.466813	5.0	discard	set scalar lr to 0.455
+aa134b0	0.466747	5.0	discard	set scalar lr to 0.4575
+4a2f1cb	0.467129	5.0	discard	set scalar lr to 0.4625
+32c626a	0.466545	5.0	discard	set scalar lr to 0.465
+a897f96	0.466604	5.0	discard	set weight decay to 0.10
+3d103ab	0.466833	5.0	discard	set weight decay to 0.1025
+d726ee8	0.466364	5.0	discard	set weight decay to 0.1075
+24bd290	0.466865	5.0	discard	set weight decay to 0.11
+7aa5020	0.467037	5.0	discard	set weight decay to 0.104
+8a4ad8b	0.466638	5.0	discard	set weight decay to 0.106
+e44a124	0.466389	5.0	discard	set final lr frac to 0.045
+a68e987	0.466287	5.0	discard	set final lr frac to 0.055
+2329f89	0.466604	5.0	discard	set warmdown ratio to 0.625
+ec02e0d	0.466283	5.0	discard	set warmdown ratio to 0.675
+f070eda	0.466429	5.0	discard	set unembedding lr to 0.0065
+77596d2	0.466298	5.0	discard	set unembedding lr to 0.0068
+fce087a	0.466122	5.0	keep	set unembedding lr to 0.007
+dd8a051	0.467030	5.0	discard	set unembedding lr to 0.0075
+078e852	0.466333	5.0	discard	set embedding lr to 0.575
+4ee1375	0.466447	5.0	discard	set embedding lr to 0.625
+6f11d58	0.466638	5.0	discard	set unembedding lr to 0.0069
+9dff59e	0.466413	5.0	discard	set unembedding lr to 0.0071
+1bf242f	0.466449	5.0	discard	set unembedding lr to 0.0072
+95c5030	0.466603	5.0	discard	set scalar lr to 0.455
+8bdae86	0.466313	5.0	discard	set scalar lr to 0.465
+14579d8	0.466012	5.0	keep	set weight decay to 0.10
+b9f9bd0	0.466356	5.0	discard	set weight decay to 0.095
+5240bd0	0.465767	5.0	keep	set weight decay to 0.0975
+7a4d462	0.465975	5.0	discard	set weight decay to 0.099
+75655ed	0.466112	5.0	discard	set weight decay to 0.101
+22a0676	0.466058	5.0	discard	set weight decay to 0.1025
+b0065c8	0.466335	5.0	discard	set weight decay to 0.097
+2ca0f9e	0.465961	5.0	discard	set weight decay to 0.098
+5f31be0	0.466146	5.0	discard	set weight decay to 0.0965
+d175881	0.466219	5.0	discard	set weight decay to 0.0985
+26dfa9a	0.465705	5.0	keep	set weight decay to 0.09775
+4bcd272	0.466435	5.0	discard	set weight decay to 0.097625
